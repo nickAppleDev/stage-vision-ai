@@ -1,0 +1,5 @@
+{
+  "name": "Stage Vision AI",
+  "description": "An AI-powered application that allows users to upload photos of empty rooms, select a design style, and generate realistically staged interior designs using Google Gemini.",
+  "requestFramePermissions": []
+}
